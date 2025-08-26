@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 3</title>
+   
+
+    <style>
+         .container {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            grid-template-rows: repeat(7, 1fr);
+            gap: 8px;
+            initial-letter-align: center;
+            font-size: 80px;
+            font-weight: bold;
+            text-align: center;
+       }
+    
+        .div1 {
+            grid-column: span 5 / span 5;
+            grid-row: span 3 / span 3;
+            background-color: lightblue;
+            height: 300px;
+            grid-row-start: 1;
+            grid-row-end: 4;
+            grid-column-start: 1;
+            grid-column-end: 6;
+            
+        }
+
+        .div2 {
+            grid-column: span 4 / span 4;
+            grid-row: span 2 / span 2;
+            grid-row-start: 4;
+            background-color: rgb(230, 14, 227);
+            height: 200px;
+            grid-row-start: 4;
+            grid-row-end: 6;    
+            grid-column-start: 1;
+            grid-column-end: 5;
+            
+
+        }
+
+        .div3 {
+            grid-column: span 2 / span 2;
+            grid-row: span 2 / span 2;
+            grid-column-start: 1;
+            grid-row-start: 6;
+            grid-row-end: 8;
+            background-color: lightcoral;
+            height: 200px;
+            
+            
+            
+        }
+
+        .div4 {
+            grid-column: span 2 / span 2;
+            grid-row: span 2 / span 2;
+            grid-column-start: 3;
+            grid-row-start: 6;
+            grid-row-end: 8;
+            grid-column-end: 5;
+            background-color: rgb(99, 158, 229);
+            height: 200px;
+            
+
+        }
+
+        .div5 {
+            grid-row: span 4 / span 4;
+            grid-column-start: 5;
+            grid-row-start: 4;
+            background-color: lightseagreen;
+        
+        }
+        
+        @media (min-width:100px ) and (max-width: 766px) {
+        
+            .container {
+                display: grid;
+                grid-template-columns: repeat(6, 1fr);
+                grid-template-rows: repeat(9, 1fr);
+                gap: 8px;
+            }
+                
+            .div1 {
+                grid-column: span 6 / span 6;
+                grid-row: span 2 / span 2;
+                grid-row-start: 1;
+                grid-row-end: 2;
+                height: 150px;
+                
+            }
+
+            .div2 {
+                grid-column: span 6 / span 6;
+                grid-row: span 3 / span 3;
+                grid-row-start: 2;
+                grid-row-end: 4;
+                grid-column-start: 1;
+                height: 150px;
+            }
+
+            .div3 {
+                grid-column: span 3 / span 3;
+                grid-row: span 2 / span 2;
+                grid-row-start: 3;
+                grid-row-end: 6;
+                grid-column-start: 1;
+                grid-column-end:4;
+                height: 300px;
+            }
+
+            .div4 {
+                grid-column: span 3 / span 3;
+                grid-row: span 2 / span 2;
+                grid-column-start: 4;
+                grid-row-start: 3;
+                grid-row-end: 6;
+                grid-column-end:7;
+                height: 300px;
+
+                
+            }
+
+            .div5 {
+                grid-column: span 6 / span 6;
+                grid-row: span 2 / span 2;
+                grid-row-start: 5;
+                grid-row-end: 6+3;
+                grid-column-start: 1;
+                grid-column-end:7;
+                height: 250px;
+            }
+        }
+    
+    </style>
+</head>
+<body>
+    
+
+<div class="container">
+    <div class="div1"><center>A</center></div>
+    <div class="div2"><center>B</center></div>
+    <div class="div3"><center>C</center></div>
+    <div class="div4"><center>D</center></div>
+    <div class="div5"><center>E</center></div>
+</div>
+    
+
+    
+
+    </style>
+    
+   
+</body>
+</html>
